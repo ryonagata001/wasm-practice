@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "ESNext",
+        "lib": [],
+        "noEmit": true,
+        "skipLibCheck": true,
+        "strict": false,
+        "types": []
+    },
+    "include": [
+        "./**/*"
+    ],
+    "exclude": [
+        "node_modules"
+    ],
+    "files": [
+        "../node_modules/assemblyscript/std/assembly/index.d.ts"
+    ]
+}

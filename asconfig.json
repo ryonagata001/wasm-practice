@@ -1,0 +1,17 @@
+{
+  "targets": {
+    "release": {
+      "binaryFile": "build/index.wasm",
+      "textFile": "build/index.wat",
+      "sourceMap": true,
+      "optimizeLevel": 3,
+      "shrinkLevel": 2,
+      "converge": false,
+      "noAssert": false
+    }
+  },
+  "options": {
+    "bindings": "esm"
+  }
+}
+
